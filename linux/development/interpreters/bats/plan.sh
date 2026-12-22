@@ -1,6 +1,6 @@
 pkg_name="bats"
 pkg_origin="core"
-pkg_version="1.8.2"
+pkg_version="1.14.0"
 pkg_maintainer="The Habitat Maintainers <humans@habitat.sh>"
 pkg_description="\
 Bats is a TAP-compliant testing framework for Bash. It provides a simple way \
@@ -9,7 +9,7 @@ to verify that the UNIX programs you write behave as expected.\
 pkg_upstream_url="https://github.com/bats-core/bats-core"
 pkg_license=('MIT')
 pkg_source="https://github.com/bats-core/bats-core/archive/refs/tags/v${pkg_version}.tar.gz"
-pkg_shasum="0f2df311a536e625a72bff64c838e67c7b5032e6ea9edcdf32758303062b2f3b"
+pkg_shasum="bb537b70b15b732f6d8827dd6578e3d8ce166636ce1f18ea9a074184fcce9177"
 pkg_dirname="bats-core-${pkg_version}"
 
 pkg_deps=(
