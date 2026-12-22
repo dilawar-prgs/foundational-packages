@@ -1,13 +1,13 @@
 program="RHash"
 pkg_name="librhash"
 pkg_origin="core"
-pkg_version="1.4.3"
+pkg_version="1.4.7"
 pkg_maintainer="The Habitat Maintainers <humans@habitat.sh>"
 pkg_license=('0BSD')
 pkg_upstream_url="https://rhash.sourceforge.net/"
 pkg_description="Console utility and library for computing and verifying hash sums of files"
 pkg_source="https://github.com/rhash/RHash/archive/refs/tags/v${pkg_version}.tar.gz"
-pkg_shasum="1e40fa66966306920f043866cbe8612f4b939b033ba5e2708c3f41be257c8a3e"
+pkg_shasum="fd0c9a540a542dfbdd3474edc2e15f4f77bc91db778e2581f6a2a80f1f5c82c6"
 pkg_dirname="${program}-${pkg_version}"
 pkg_deps=(
 	core/glibc
