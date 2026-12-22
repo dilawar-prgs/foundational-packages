@@ -1,12 +1,12 @@
 pkg_name="libuv"
 pkg_origin="core"
-pkg_version="1.51.0"
+pkg_version="1.53.0"
 pkg_maintainer="The Habitat Maintainers <humans@habitat.sh>"
 pkg_license=('MIT')
 pkg_upstream_url="http://libuv.org/"
 pkg_description="libuv is a multi-platform support library with a focus on asynchronous I/O."
 pkg_source="https://github.com/libuv/libuv/archive/v${pkg_version}.tar.gz"
-pkg_shasum="27e55cf7083913bfb6826ca78cde9de7647cded648d35f24163f2d31bb9f51cd"
+pkg_shasum="279f3f67a24bb9921fe999ca6cd5e332fade8d515873ef9ba054b70e70a31d9e"
 pkg_deps=(core/glibc)
 pkg_build_deps=(
 	core/autoconf
