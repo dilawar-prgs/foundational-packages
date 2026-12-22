@@ -2,13 +2,13 @@ program="tcl"
 
 pkg_name="tcl"
 pkg_origin="core"
-pkg_version="8.6.16"
+pkg_version="8.6.19"
 pkg_maintainer="The Habitat Maintainers <humans@habitat.sh>"
 pkg_description="Tool Command Language -- A dynamic programming language."
 pkg_upstream_url="http://tcl.sourceforge.net/"
 pkg_license=('TCL')
 pkg_source="http://downloads.sourceforge.net/sourceforge/${program}/${program}${pkg_version}-src.tar.gz"
-pkg_shasum="91cb8fa61771c63c262efb553059b7c7ad6757afa5857af6265e4b0bdc2a14a5"
+pkg_shasum="667c2d3302c90d9d8c7285a3de744ee8ad97e725b959b4049a0f45a1d7a65238"
 pkg_dirname="${program}${pkg_version}"
 pkg_deps=(
 	core/gcc-libs
