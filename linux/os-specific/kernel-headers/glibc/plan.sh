@@ -1,12 +1,12 @@
 pkg_name="linux-headers"
 pkg_origin="core"
-pkg_version="5.19.8"
+pkg_version="5.19.17"
 pkg_maintainer="The Habitat Maintainers <humans@habitat.sh>"
 pkg_description="The Linux kernel headers"
 pkg_upstream_url="https://kernel.org"
 pkg_license=('GPL-2.0-only')
 pkg_source="https://www.kernel.org/pub/linux/kernel/v5.x/linux-${pkg_version}.tar.xz"
-pkg_shasum="616308795a952a6a39b4c74807c33916850eb7166d8ed7c9a87a1ba55d7487ce"
+pkg_shasum="c93bb384a97ad1f0a4f18e442ce0291242722f78023eca658b22344541f09489"
 pkg_dirname="linux-$pkg_version"
 
 pkg_include_dirs=(include)
