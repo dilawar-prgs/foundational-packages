@@ -1,6 +1,6 @@
 pkg_name="sed"
 pkg_origin="core"
-pkg_version="4.9"
+pkg_version="4.10"
 pkg_maintainer="The Habitat Maintainers <humans@habitat.sh>"
 pkg_description="\
 sed (stream editor) is a non-interactive command-line text editor. sed is \
@@ -12,7 +12,7 @@ substituting multiple occurrences of a string within a file.\
 pkg_upstream_url="https://www.gnu.org/software/sed/"
 pkg_license=('GPL-3.0-only')
 pkg_source="http://ftp.gnu.org/gnu/$pkg_name/${pkg_name}-${pkg_version}.tar.xz"
-pkg_shasum="6e226b732e1cd739464ad6862bd1a1aba42d7982922da7a53519631d24975181"
+pkg_shasum="b8e72182b2ec96a3574e2998c47b7aaa64cc20ce000d8e9ac313cc07cecf28c7"
 pkg_deps=(
 	core/acl
 	core/glibc
