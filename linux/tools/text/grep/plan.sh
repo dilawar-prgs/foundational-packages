@@ -2,7 +2,7 @@ program="grep"
 
 pkg_name="grep"
 pkg_origin="core"
-pkg_version="3.11"
+pkg_version="3.12"
 pkg_maintainer="The Habitat Maintainers <humans@habitat.sh>"
 pkg_description="\
 Grep searches one or more input files for lines containing a match to a \
@@ -11,7 +11,7 @@ specified pattern. By default, Grep outputs the matching lines.\
 pkg_upstream_url="https://www.gnu.org/software/grep/"
 pkg_license=('GPL-3.0-or-later')
 pkg_source="http://ftp.gnu.org/gnu/${program}/${program}-${pkg_version}.tar.xz"
-pkg_shasum="1db2aedde89d0dea42b16d9528f894c8d15dae4e190b59aecc78f5a951276eab"
+pkg_shasum="2649b27c0e90e632eadcd757be06c6e9a4f48d941de51e7c0f83ff76408a07b9"
 pkg_dirname="${program}-${pkg_version}"
 
 pkg_deps=(
