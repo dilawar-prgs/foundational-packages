@@ -1,7 +1,7 @@
 program="automake"
 pkg_name="automake"
 pkg_origin="core"
-pkg_version="1.17"
+pkg_version="1.20"
 pkg_maintainer="The Habitat Maintainers <humans@habitat.sh>"
 pkg_description="\
 Automake is a tool for automatically generating Makefile.in files compliant \
@@ -10,7 +10,7 @@ with the GNU Coding Standards.\
 pkg_upstream_url="https://www.gnu.org/software/automake/"
 pkg_license=('GPL-2.0-or-later' 'LGPL-2.1-or-later')
 pkg_source="http://ftp.gnu.org/gnu/${pkg_name}/${pkg_name}-${pkg_version}.tar.xz"
-pkg_shasum="8920c1fc411e13b90bf704ef9db6f29d540e76d232cb3b2c9f4dc4cc599bd990"
+pkg_shasum="f6f34dad4cbe395715762b0710f7c511e39bd5cf777e6b95818ccbecf7714248"
 
 pkg_deps=(
 	core/perl
