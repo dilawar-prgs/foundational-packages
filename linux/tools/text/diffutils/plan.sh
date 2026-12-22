@@ -2,7 +2,7 @@ program="diffutils"
 
 pkg_name="diffutils"
 pkg_origin="core"
-pkg_version="3.11"
+pkg_version="3.12"
 pkg_maintainer="The Habitat Maintainers <humans@habitat.sh>"
 pkg_description="\
 GNU Diffutils is a package of several programs related to finding differences \
@@ -11,7 +11,7 @@ between files.\
 pkg_upstream_url="https://www.gnu.org/software/diffutils"
 pkg_license=('GPL-3.0-or-later')
 pkg_source="http://ftp.gnu.org/gnu/${program}/${program}-${pkg_version}.tar.xz"
-pkg_shasum="a73ef05fe37dd585f7d87068e4a0639760419f810138bd75c61ddaa1f9e2131e"
+pkg_shasum="7c8b7f9fc8609141fdea9cece85249d308624391ff61dedaf528fcb337727dfd"
 pkg_dirname="${program}-${pkg_version}"
 pkg_deps=(
 	core/glibc
