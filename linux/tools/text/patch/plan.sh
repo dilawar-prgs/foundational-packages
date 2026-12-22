@@ -2,7 +2,7 @@
 # shellcheck disable=SC2209
 pkg_name="patch"
 pkg_origin="core"
-pkg_version="2.7.6"
+pkg_version="2.8.1"
 pkg_maintainer="The Habitat Maintainers <humans@habitat.sh>"
 pkg_description="\
 Patch takes a patch file containing a difference listing produced by the diff \
@@ -12,7 +12,7 @@ patched versions.\
 pkg_upstream_url="https://www.gnu.org/software/patch/"
 pkg_license=('GPL-3.0-or-later')
 pkg_source="http://ftp.gnu.org/gnu/$pkg_name/${pkg_name}-${pkg_version}.tar.xz"
-pkg_shasum="ac610bda97abe0d9f6b7c963255a11dcb196c25e337c61f94e4778d632f1d8fd"
+pkg_shasum="3240c7959c5347c8ed347e3c4201c0337bf4240d5cf09d68889e58eeaba30e17"
 pkg_deps=(
 	core/glibc
 	core/attr
