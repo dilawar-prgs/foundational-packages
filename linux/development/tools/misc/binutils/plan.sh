@@ -2,7 +2,7 @@ program="binutils"
 
 pkg_name="binutils"
 pkg_origin="core"
-pkg_version="2.44"
+pkg_version="2.47"
 pkg_maintainer="The Habitat Maintainers <humans@habitat.sh>"
 pkg_description="\
 The GNU Binary Utilities, or binutils, are a set of programming tools for \
@@ -12,7 +12,7 @@ and assembly source code.\
 pkg_upstream_url="https://www.gnu.org/software/binutils/"
 pkg_license=('GPL-3.0-or-later')
 pkg_source="http://ftp.gnu.org/gnu/${program}/${program}-${pkg_version}.tar.bz2"
-pkg_shasum="f66390a661faa117d00fab2e79cf2dc9d097b42cc296bf3f8677d1e7b452dc3a"
+pkg_shasum="3068128c75cda9f898ccb4211d360246e8e195ffcc9dfb655b23ae23a54800e8"
 pkg_dirname="${program}-${pkg_version}"
 pkg_bin_dirs=(
 	bin
