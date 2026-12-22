@@ -2,7 +2,7 @@ program="gawk"
 
 pkg_name="gawk"
 pkg_origin="core"
-pkg_version="5.3.1"
+pkg_version="5.4.2"
 pkg_maintainer="The Habitat Maintainers <humans@habitat.sh>"
 pkg_description="\
 The awk utility interprets a special-purpose programming language that makes \
@@ -12,7 +12,7 @@ code.\
 pkg_upstream_url="http://www.gnu.org/software/gawk/"
 pkg_license=('GPL-3.0-or-later' 'LGPL-2.0-only')
 pkg_source="http://ftp.gnu.org/gnu/${program}/${program}-${pkg_version}.tar.gz"
-pkg_shasum="fa41b3a85413af87fb5e3a7d9c8fa8d4a20728c67651185bb49c38a7f9382b1e"
+pkg_shasum="79c46f5de14401663c63c8df4fc45c3bda76f6329d73b213523a7c71f32f7243"
 pkg_dirname="${program}-${pkg_version}"
 
 pkg_deps=(
