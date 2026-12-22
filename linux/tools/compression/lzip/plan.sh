@@ -1,12 +1,12 @@
 pkg_name="lzip"
 pkg_origin="core"
-pkg_version="1.25"
+pkg_version="1.26"
 pkg_description="A lossless data compressor with a user interface similar to the one of gzip or bzip2."
 pkg_upstream_url="http://www.nongnu.org/lzip/lzip.html"
 pkg_license=('GPL-2.0')
 pkg_maintainer="The Habitat Maintainers <humans@habitat.sh>"
 pkg_source="http://download.savannah.gnu.org/releases/lzip/lzip-${pkg_version}.tar.gz"
-pkg_shasum="09418a6d8fb83f5113f5bd856e09703df5d37bae0308c668d0f346e3d3f0a56f"
+pkg_shasum="641cf30961525cbe3b340cc883436c8854e9f5032f459f444de4782b621e6572"
 pkg_deps=(
 	core/glibc
 	core/gcc-libs
