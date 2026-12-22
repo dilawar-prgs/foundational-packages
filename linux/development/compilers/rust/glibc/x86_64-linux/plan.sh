@@ -1,7 +1,7 @@
 #shellcheck disable=SC2034,SC2154,SC2164
 pkg_name="rust"
 pkg_origin="core"
-pkg_version="1.99.0"
+pkg_version="1.100.1"
 pkg_maintainer="The Habitat Maintainers <humans@habitat.sh>"
 pkg_description="\
 Rust is a systems programming language that runs blazingly fast, prevents \
@@ -11,7 +11,7 @@ pkg_upstream_url="https://www.rust-lang.org/"
 pkg_license=('Apache-2.0' 'MIT')
 _url_base="https://static.rust-lang.org/dist"
 pkg_source="$_url_base/${pkg_name}-${pkg_version}-x86_64-unknown-linux-gnu.tar.gz"
-pkg_shasum="de0581ca9d732295a6474cfbd02461db27d69acd5050a8206523a8d6fa1599db"
+pkg_shasum="0b9af2dbe8d25733adcaac2da452fbe3e43cf4300255102d20d4d1c2e386935d"
 pkg_dirname="${pkg_name}-${pkg_version}-x86_64-unknown-linux-gnu"
 pkg_deps=(
 	core/binutils
