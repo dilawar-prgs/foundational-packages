@@ -2,7 +2,7 @@ program="shadow"
 
 pkg_name="shadow"
 pkg_origin="core"
-pkg_version="4.17.4"
+pkg_version="4.20.5"
 pkg_maintainer="The Habitat Maintainers <humans@habitat.sh>"
 pkg_description="\
 Password and account management tool suite.
@@ -10,7 +10,7 @@ Password and account management tool suite.
 pkg_upstream_url="https://github.com/shadow-maint/shadow"
 pkg_license=('Artistic-1.0')
 pkg_source="https://github.com/shadow-maint/${pkg_name}/releases/download/${pkg_version}/${pkg_name}-${pkg_version}.tar.xz"
-pkg_shasum="554801054694ff7d8a7abdf0d6ece34e2f16e111673cc01b8c9ee1278451181e"
+pkg_shasum="31bd734264278d49e6098282274a20f6bc2fe7224ccecd722a4d21cc45dc980b"
 pkg_dirname="${program}-${pkg_version}"
 
 pkg_deps=(
