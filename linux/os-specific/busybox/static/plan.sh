@@ -1,10 +1,10 @@
 pkg_name="busybox-static"
 pkg_origin="core"
-pkg_version="1.36.1"
+pkg_version="1.38.0"
 pkg_maintainer="The Habitat Maintainers <humans@habitat.sh>"
 pkg_license=('GPL-2.0-only' 'bzip2-1.0.6')
 pkg_source="https://busybox.net/downloads/busybox-${pkg_version}.tar.bz2"
-pkg_shasum="b8cc24c9574d809e7279c3be349795c5d5ceb6fdf19ca709f80cde50e47de314"
+pkg_shasum="34f9ea6ff8636f2c9241153b9114eefa9e65674a45318ae1ef95bb5f31c53bb2"
 pkg_dirname="busybox-${pkg_version}"
 pkg_bin_dirs=(bin)
 pkg_interpreters=(
