@@ -2,13 +2,13 @@ program="cmake"
 
 pkg_name="cmake"
 pkg_origin="core"
-pkg_version="4.2.3"
+pkg_version="4.5.2"
 pkg_maintainer='The Habitat Maintainers <humans@habitat.sh>'
 pkg_license=('BSD-3-Clause')
 pkg_description="CMake is an open-source, cross-platform family of tools designed to build, test and package software"
 pkg_upstream_url="https://cmake.org/"
 pkg_source="https://github.com/Kitware/CMake/releases/download/v${pkg_version}/cmake-${pkg_version}.tar.gz"
-pkg_shasum="7efaccde8c5a6b2968bad6ce0fe60e19b6e10701a12fce948c2bf79bac8a11e9"
+pkg_shasum="643d30d1e939eaf827a9a8c4f1ec3ff67c2f6df9f8b90dc523f2c37eb545a2a7"
 pkg_dirname="${program}-${pkg_version}"
 pkg_deps=(
 	core/bzip2
