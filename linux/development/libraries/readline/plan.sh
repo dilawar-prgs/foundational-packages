@@ -2,14 +2,14 @@ program="readline"
 
 pkg_name="readline"
 pkg_origin="core"
-pkg_version="8.2.13"
+pkg_version="8.3"
 pkg_maintainer="The Habitat Maintainers <humans@habitat.sh>"
 pkg_description="The GNU Readline library provides a set of functions for use by applications \
 that allow users to edit command lines as they are typed in."
 pkg_upstream_url="http://tiswww.case.edu/php/chet/readline/rltop.html"
 pkg_license=('GPL-3.0-only')
 pkg_source="http://ftp.gnu.org/gnu/${program}/${program}-${pkg_version}.tar.gz"
-pkg_shasum="0e5be4d2937e8bd9b7cd60d46721ce79f88a33415dd68c2d738fb5924638f656"
+pkg_shasum="fe5383204467828cd495ee8d1d3c037a7eba1389c22bc6a041f627976f9061cc"
 pkg_dirname="${program}-${pkg_version}"
 
 pkg_deps=(
