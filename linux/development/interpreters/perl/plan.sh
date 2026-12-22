@@ -1,6 +1,6 @@
 pkg_name="perl"
 pkg_origin="core"
-pkg_version="5.40.1"
+pkg_version="5.45.6"
 pkg_maintainer="The Habitat Maintainers <humans@habitat.sh>"
 pkg_description="\
 Perl 5 is a highly capable, feature-rich programming language with over 29 \
@@ -9,7 +9,7 @@ years of development.\
 pkg_upstream_url="http://www.perl.org/"
 pkg_license=('Artistic-1.0 OR GPL-1.0-or-later')
 pkg_source="http://www.cpan.org/src/5.0/${pkg_name}-${pkg_version}.tar.gz"
-pkg_shasum="02f8c45bb379ed0c3de7514fad48c714fd46be8f0b536bfd5320050165a1ee26"
+pkg_shasum="b26065040d58bc4edd724b77b779bb85eb7cbaca2b2ac0ec8ebbad6c41dd3141"
 pkg_deps=(
 	core/zlib
 	core/bzip2
