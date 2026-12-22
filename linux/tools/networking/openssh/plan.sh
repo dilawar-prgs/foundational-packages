@@ -1,12 +1,12 @@
 pkg_name="openssh"
 pkg_origin="core"
-pkg_version="10.0p1"
+pkg_version="10.6p2"
 pkg_maintainer="The Habitat Maintainers <humans@habitat.sh>"
 pkg_description="Provides OpenSSH client and server."
 pkg_upstream_url="https://www.openssh.com/"
 pkg_license=('SSH-OpenSSH')
 pkg_source="http://mirror.wdc1.us.leaseweb.net/openbsd/OpenSSH/portable/${pkg_name}-${pkg_version}.tar.gz"
-pkg_shasum="021a2e709a0edf4250b1256bd5a9e500411a90dddabea830ed59cef90eb9d85c"
+pkg_shasum="9ae44872090cf2f06b3cf9ff147e7f16f309671340763ed2f99248398ae29d5b"
 
 pkg_deps=(
 	core/glibc
