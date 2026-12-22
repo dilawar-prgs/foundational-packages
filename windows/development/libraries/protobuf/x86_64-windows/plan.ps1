@@ -1,12 +1,12 @@
 $pkg_name="protobuf"
 $pkg_origin="core"
-$pkg_version="3.27.3"
+$pkg_version="3.29.6-objectivec"
 $pkg_file_name=$pkg_name + ($pkg_version).Replace(".", "")
 $pkg_description="Protocol buffers are a language-neutral, platform-neutral extensible mechanism for serializing structured data."
 $pkg_upstream_url="https://developers.google.com/protocol-buffers/"
 $pkg_license=("BSD")
 $pkg_source="https://github.com/protocolbuffers/protobuf/archive/refs/tags/v${pkg_version}.zip"
-$pkg_shasum="dda7464336f1f8072ce087b4d7c2d3647d57961b0fd38ebf6308e8417c18ac85"
+$pkg_shasum="7ad8137492f1e9107a061b0aeca4aed3c11167c98c51c3e7a312723054ec54f5"
 $pkg_deps=@(
     "core/zlib"
 )
