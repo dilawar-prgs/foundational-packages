@@ -1,6 +1,6 @@
 pkg_name="mg"
 pkg_origin="core"
-pkg_version="20250523"
+pkg_version="20260719"
 pkg_maintainer="The Habitat Maintainers <humans@habitat.sh>"
 pkg_description="\
 mg is Micro GNU/emacs, this is a portable version of the mg maintained by the \
@@ -9,7 +9,7 @@ OpenBSD team.\
 pkg_upstream_url="https://github.com/hboetes/mg"
 pkg_license=('LicenseRef-Public-Domain')
 pkg_source="https://github.com/hboetes/$pkg_name/archive/$pkg_version.tar.gz"
-pkg_shasum="2bb668474a9f4b9edd5bba12677cc5ac9fd788f5187a100c880d74c328c874d0"
+pkg_shasum="8ca736b1e57d9681e7921d37b9cf0282e3098e2929ed37384400c78dae54762d"
 
 pkg_deps=(
 	core/glibc
