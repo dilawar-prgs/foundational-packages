@@ -2,7 +2,7 @@ program="attr"
 
 pkg_name="attr"
 pkg_origin="core"
-pkg_version="2.5.2"
+pkg_version="2.6.0"
 pkg_maintainer="The Habitat Maintainers <humans@habitat.sh>"
 pkg_description="\
 Commands for Manipulating Filesystem Extended Attributes.
@@ -10,7 +10,7 @@ Commands for Manipulating Filesystem Extended Attributes.
 pkg_upstream_url="https://savannah.nongnu.org/projects/attr/"
 pkg_license=('GPL-2.0-or-later')
 pkg_source="http://download.savannah.gnu.org/releases/${program}/${program}-${pkg_version}.tar.gz"
-pkg_shasum="39bf67452fa41d0948c2197601053f48b3d78a029389734332a6309a680c6c87"
+pkg_shasum="d42fa374513180bb48cb11a46696f488240e5124ff1e6ad88b0abff706985612"
 pkg_dirname="${program}-${pkg_version}"
 
 pkg_deps=(
