@@ -1,5 +1,5 @@
 pkg_name="libffi"
-pkg_version="3.4.7"
+pkg_version="3.8.3"
 pkg_origin="core"
 pkg_license=('MIT')
 pkg_maintainer="The Habitat Maintainers <humans@habitat.sh>"
@@ -8,7 +8,7 @@ pkg_upstream_url="https://sourceware.org/libffi"
 pkg_description="The libffi library provides a portable, high level programming interface to various calling conventions.\
   This allows a programmer to call any function specified by a call interface description at run-time."
 pkg_filename=${pkg_name}-${pkg_version}.tar.gz
-pkg_shasum=138607dee268bdecf374adf9144c00e839e38541f75f24a1fcf18b78fda48b2d
+pkg_shasum=ec4eced49619165c5a18a66b00a0a501250e74eb1b0e7b6547c8beabf95a98e2
 pkg_deps=(
 	core/glibc
 )
