@@ -2,13 +2,13 @@ program="gettext"
 
 pkg_name="gettext"
 pkg_origin="core"
-pkg_version="0.24"
+pkg_version="0.26"
 pkg_maintainer="The Habitat Maintainers <humans@habitat.sh>"
 pkg_description="GNU internationalization library."
 pkg_upstream_url="http://www.gnu.org/software/gettext/"
 pkg_license=('GPL-3.0-or-later' 'LGPL-2.1-only')
 pkg_source="http://ftp.gnu.org/gnu/$program/${program}-${pkg_version}.tar.gz"
-pkg_shasum="c918503d593d70daf4844d175a13d816afacb667c06fba1ec9dcd5002c1518b7"
+pkg_shasum="39acf4b0371e9b110b60005562aace5b3631fed9b1bb9ecccfc7f56e58bb1d7f"
 pkg_dirname="${program}-${pkg_version}"
 pkg_deps=(
 	core/acl
