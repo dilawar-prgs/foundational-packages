@@ -2,13 +2,13 @@ program="flex"
 
 pkg_name="flex"
 pkg_origin="core"
-pkg_version="2.6.4"
+pkg_version="2.7.25"
 pkg_maintainer="The Habitat Maintainers <humans@habitat.sh>"
 pkg_description="Flex is a fast lexical analyser generator. It is a tool for generating programs that perform pattern-matching on text. Flex is a free (but non-GNU) implementation of the original Unix lex program."
 pkg_license=('LicenseRef-flex')
 pkg_upstream_url="https://www.gnu.org/software/flex/"
 pkg_source="https://github.com/westes/flex/releases/download/v${pkg_version}/${program}-${pkg_version}.tar.gz"
-pkg_shasum="e87aae032bf07c26f85ac0ed3250998c37621d95f8bd748b31f15b33c45ee995"
+pkg_shasum="9129cc37c086f87de7b25138bb098180d5cdc77bc66a9230b39f8028ee82734e"
 pkg_dirname="${program}-${pkg_version}"
 
 pkg_deps=(
