@@ -1,5 +1,5 @@
 pkg_name="git"
-pkg_version="2.56.1"
+pkg_version="2.98.0"
 pkg_origin="core"
 pkg_description="Git is a free and open source distributed version control
   system designed to handle everything from small to very large projects with
@@ -9,7 +9,7 @@ pkg_license=('GPL-2.0-only' 'LGPL-2.1-only')
 pkg_maintainer="The Habitat Maintainers <humans@habitat.sh>"
 pkg_source="https://www.kernel.org/pub/software/scm/git/${pkg_name}-${pkg_version}.tar.gz"
 pkg_filename="${pkg_name}-${pkg_version}.tar.gz"
-pkg_shasum="fd0c0495427dc9ac445fdced8e36bb5eb6f233a14da5db3c6dfd8dcfa7f85761"
+pkg_shasum="c11dc31fe699c007d646d1d109be63afceb6da1e0c33b71b6e0e7bab4b95bca7"
 pkg_deps=(
 	core/bash
 	core/cacerts
