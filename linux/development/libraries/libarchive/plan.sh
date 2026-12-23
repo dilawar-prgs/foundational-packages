@@ -1,13 +1,13 @@
 program="libarchive"
 pkg_name="libarchive"
 pkg_origin="core"
-pkg_version="3.8.11"
+pkg_version="3.8.12"
 pkg_maintainer="The Habitat Maintainers <humans@habitat.sh>"
 pkg_description="Multi-format archive and compression library"
 pkg_upstream_url="https://www.libarchive.org"
 pkg_license=('BSD-2-Clause')
 pkg_source="http://www.libarchive.org/downloads/${program}-${pkg_version}.tar.gz"
-pkg_shasum="900fe9fc7237c2b04f090f3c3648de8fe597525771f5035016537ce2d667d12b"
+pkg_shasum="6f7a14d9988277aa115ef9b6c83a4aaae8e0ff0aa5861ed1e743dbd81f4d7454"
 pkg_dirname="${program}-${pkg_version}"
 pkg_deps=(
 	core/acl
