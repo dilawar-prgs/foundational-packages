@@ -1,11 +1,11 @@
 pkg_name="tzdata"
 pkg_origin="core"
-pkg_version="2025b"
+pkg_version="2026f"
 pkg_description="Sources for time zone and daylight saving time data"
 pkg_maintainer="The Habitat Maintainers <humans@habitat.sh>"
 pkg_license=('LicenseRef-Public-Domain')
 pkg_source="https://www.iana.org/time-zones/repository/releases/${pkg_name}${pkg_version}.tar.gz"
-pkg_shasum="11810413345fc7805017e27ea9fa4885fd74cd61b2911711ad038f5d28d71474"
+pkg_shasum="01b4a91cec5167ed48c11e8ab78f2048cead78ce94b0cafcad0ae8c5a3044d3d"
 pkg_upstream_url="http://www.iana.org/time-zones"
 pkg_dirname="${pkg_name}-${pkg_version}"
 
